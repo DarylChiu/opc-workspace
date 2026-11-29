@@ -658,3 +658,4 @@
 {"ts": 1795881168, "round": "20261128235248", "proxy_port_up": 1, "sys_proxy": 1, "gateway_up": 0, "node": "🇺🇸 美国 01", "ok": 3, "fail": 0, "total": 3, "lat_avg": 4.126, "fail_codes": "", "cn_direct_ok": 1}
 {"ts": 1795881303, "round": "20261128235503", "proxy_port_up": 1, "sys_proxy": 1, "gateway_up": 0, "node": "🇺🇸 美国 01", "ok": 3, "fail": 0, "total": 3, "lat_avg": 3.091, "fail_codes": "", "cn_direct_ok": 1}
 {"ts": 1795881435, "round": "20261128235715", "proxy_port_up": 1, "sys_proxy": 1, "gateway_up": 0, "node": "🇺🇸 美国 01", "ok": 3, "fail": 0, "total": 3, "lat_avg": 3.04, "fail_codes": "", "cn_direct_ok": 1}
+{"ts": 1795881567, "round": "20261128235927", "proxy_port_up": 1, "sys_proxy": 1, "gateway_up": 0, "node": "🇺🇸 美国 01", "ok": 3, "fail": 0, "total": 3, "lat_avg": 3.46, "fail_codes": "", "cn_direct_ok": 1}
