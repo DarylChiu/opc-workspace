@@ -1,5 +1,17 @@
 # Recent Conversations
-Last updated: 2026-11-01 16:13 GMT+8
+Last updated: 2026-11-30 22:47 GMT+8
+
+## 2026-11-28 → 11-30 — 断连三天后回归
+- 11/28–11/29 完全离线：main Agent 无任何 session 写入，两日仅 Cron 骨架日记（断链起点为 11-27 10:28 Codex 调研完成）
+- 11/30 10:41 Balance 成本扫描上报看板 `/api/costs` 连接被拒 → 定位 8765 无进程、serveo 隧道仍存活直指空端口（最隐蔽故障形态）→ `manage.sh start` 重启 PID 6034，接口 200，数据与扫描一致（今日 $0.0177 / 本月 $12.4253 / 全量 $301.2615）
+- 11/30 10:45 Daryl：「断连三天了，回来了吗？」→ 如实汇报三天无产出 + 两项待拍板（看板 launchd 守护 / 断连根因排查 vs 接回 Codex 调研）
+- 11/30 10:47 Balance 回馈：认同建守护，前置需定位静默退出根因、plist 用绝对路径 + StandardErrorPath、隧道单独评估；配置变更按冻结条款归 Kitty/Daryl 定
+- 11/30 23:59 审计：修复 4 / 浅层 5 / 深层 2；三天骨架日记已全部补实；`active.md` 已刷新
+
+## 2026-11-27 — Codex 迁移可行性调研（Daryl 问）
+- 结论：**不需移植**，OpenClaw 原生支持 ChatGPT 订阅 OAuth；但 xiaofeng/Balance/Self 服务他人越「personal use」红线
+- 成本实测：日均 $0.447、月化 $13.4；Plus $20 盈亏平衡、Pro $100 纯亏；按 10 月最大强度月（1.087B token / $101）GPT Sol 级需 $3,044/月
+- 建议 B：先给 main 单独接订阅做 7 天 A/B，deepseek 作 fallback
 
 ## 2026-10-30 → 11-01 — 搬家停机＋国内首次开机恢复
 - 10/30 10:58 Daryl 关机搬家（越南 UTC+7 → 广东江门 UTC+8）；关机前完成资产保全：workspace 本地 commit 44d31265、桌面 tar 669K / bundle 717M / config 22M
