@@ -668,3 +668,4 @@
 {"ts": 1796140404, "round": "20261201235324", "proxy_port_up": 1, "sys_proxy": 1, "gateway_up": 1, "node": "🇸🇬 新加坡 01", "ok": 3, "fail": 0, "total": 3, "lat_avg": 2.523, "fail_codes": "", "cn_direct_ok": 1}
 {"ts": 1796140534, "round": "20261201235534", "proxy_port_up": 1, "sys_proxy": 1, "gateway_up": 1, "node": "🇸🇬 新加坡 01", "ok": 3, "fail": 0, "total": 3, "lat_avg": 2.912, "fail_codes": "", "cn_direct_ok": 1}
 {"ts": 1796140666, "round": "20261201235746", "proxy_port_up": 1, "sys_proxy": 1, "gateway_up": 1, "node": "🇸🇬 新加坡 01", "ok": 3, "fail": 0, "total": 3, "lat_avg": 2.986, "fail_codes": "", "cn_direct_ok": 1}
+{"ts": 1796140798, "round": "20261201235958", "proxy_port_up": 1, "sys_proxy": 1, "gateway_up": 1, "node": "🇸🇬 新加坡 01", "ok": 3, "fail": 0, "total": 3, "lat_avg": 2.63, "fail_codes": "", "cn_direct_ok": 1}
