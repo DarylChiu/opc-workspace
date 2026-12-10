@@ -1,5 +1,19 @@
 # 当前活跃任务
 
+## 🔍 2026-12-11 · 每日记忆归档审计（修复 2 / 浅层 2 / 深层 1 → 已就地纠正）
+- **审计**：`audit.sh --report` → 成本 `fresh_api_ok`（今日 $0.01 / 本月 $1.16 / 全量 $302.60；OPC API 8765：今日 $0.0054 / 本月 $1.1632 / 全量 $302.5985，一致）｜Git 备份 commit + **push 成功**｜自进化对账 PASS（checker 0 / reflexion 0）｜身份一致性 PASS｜MEMORY.md 29 行合规｜项目清单与 session 一致
+- ✅ **已修1**：`active.md` 47h 未更新 → 本次刷新（本条置顶）
+- ✅ **已修2**：`2026-12-10.md` 被判 Cron 骨架日记（24 行 / 真实章节 0）→ 补写「当日业务活动概览」，定性**纯运维/Cron 日**
+- ✅ **已修3**：Git 备份 commit + push（脚本自动，本轮 push 成功 —— 12-10 的超时问题本轮未复现，疑为瞬时网络/包大小波动）
+- 🟢 **进展**：12-09/12-10 连续两日的 `git push` 失败问题，本轮**恢复**（远端已同步今日日记与 D-1~D-3），继续观察 2–3 日确认是否稳定
+- ⏳ **遗留（延续，第 13 天）**：`audit.sh` 步骤7 骨架误报根因已定位——`real_sec=$(grep -civE ... || echo 0)` 计数为 0 时双输出 `0\n0` → 判为骨架；且午夜 00:59 跑审计时扫描 D-1 纯 Cron 日必然触发。修复建议：①`|| true` 或 `wc -l` 取数 ②加 `hour<1`/纯 Cron 日豁免。脚本全 Agent 共享，**不擅改，需 Kitty/Daryl 授权**
+- ⏳ **遗留（延续）**：步骤10 成本路径已就地修为 `~/WorkBuddy/Claw/opc-dashboard/data/cost_daily.json`，**仍需告知 Kitty**
+- ⏳ **遗留（待决策）**：Git 历史大文件（单 blob 最大 504.8MB，>50MB 共 15 个，集中在 commit `9c3a4e1`）→ 备份链虽恢复但 `.git` 仍 3.4G；建议 `git gc --aggressive` 或 filter-repo/LFS。待 Daryl 决策
+- ⏳ **教训**：`deliverables/`、`work/` 下 xlsx/zip 必须进 `.gitignore`
+- ⏳ **业务待确认（无新进展）**：HuaXing 利息 v2 两问（4% 覆盖区间 / 期初 57,526,807 归属）｜华特经营模式 CIT 10% 凭证｜M1 成本核算手册进度
+
+> 最后更新: 2026-12-11 01:05（每日审计：active.md 刷新）
+
 ## 🔍 2026-12-09 · 每日记忆归档审计（修复 2 / 浅层 3 / 深层 2 → 已就地纠正）
 - **审计**：`audit.sh --report` → 成本 `fresh_api_ok`（今日 $0.01 / 本月 $0.88 / 全量 $302.32；OPC API 8765：今日 $0.0061 / 本月 $0.8808 / 全量 $302.3161，一致）｜git pull + commit 成功，**push 被 pre-receive hook 拒绝（历史大文件）→ 远端落后 40 commits，见下 P1 项**｜自进化对账 PASS（checker 0 / reflexion 0）｜身份一致性 PASS｜MEMORY.md 29 行合规｜项目清单与 session 一致
 - ✅ **已修1**：`active.md` 71h 未更新 → 本次刷新（本条置顶）
