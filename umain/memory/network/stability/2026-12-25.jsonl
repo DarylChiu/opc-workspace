@@ -702,3 +702,4 @@
 {"ts": 1798214006, "round": "20261225235326", "proxy_port_up": 0, "sys_proxy": 1, "gateway_up": 1, "node": "", "ok": 0, "fail": 3, "total": 3, "lat_avg": 0, "fail_codes": "000 000 000", "cn_direct_ok": 1}
 {"ts": 1798214129, "round": "20261225235529", "proxy_port_up": 0, "sys_proxy": 1, "gateway_up": 1, "node": "", "ok": 0, "fail": 3, "total": 3, "lat_avg": 0, "fail_codes": "000 000 000", "cn_direct_ok": 1}
 {"ts": 1798214251, "round": "20261225235731", "proxy_port_up": 0, "sys_proxy": 1, "gateway_up": 1, "node": "", "ok": 0, "fail": 3, "total": 3, "lat_avg": 0, "fail_codes": "000 000 000", "cn_direct_ok": 1}
+{"ts": 1798214374, "round": "20261225235934", "proxy_port_up": 0, "sys_proxy": 1, "gateway_up": 1, "node": "", "ok": 0, "fail": 3, "total": 3, "lat_avg": 0, "fail_codes": "000 000 000", "cn_direct_ok": 1}
